@@ -19,7 +19,7 @@
 - 🌱 Currently exploring AI integration — LLMs & RAG
 - 👜 Ex Team Lead at JECRC Incubation Center
 - 📍 Based in Jaipur
-- ⚡ Fun fact: I Google things I definitely should remember
+- ⚡ Fun fact : I Google things I definitely should remember
 
 ---
 
@@ -28,7 +28,7 @@
 ### Languages & Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,python,react,fastapi,tailwind,mysql,postgres,sqlite" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,python,react,Node.js,Express.js,fastapi,tailwind,mysql,postgres,MongoDB,sqlite" />
   </a>
 </p>
 
@@ -36,7 +36,15 @@
 
 ## 🔥 Featured Projects
 
-### ⚡ [Classroom Management System](https://github.com/KshitijSharma19/Classroom_Management_System)
+📺  [WatchFlow - Full-Stack MERN App](https://github.com/KshitijSharma19/WatchFlow.git) 
+
+`React` `Node.js` `Express.js` `MongoDB` `JWT` `YouTube Data API`
+
+- Import YouTube playlists, track learning progress, take notes and resume videos across devices
+- Integrated **YouTube Data API** for playlist sync, auto-imports & daily learning streaks
+- 20+ REST APIs with JWT auth and ownership-based authorization
+
+⚡  [Classroom Management System](https://github.com/KshitijSharma19/Classroom_Management_System.git)
 
 `FastAPI` `React` `SQLAlchemy` `SQLite` `Tailwind CSS` `Gemini` 
 
@@ -49,13 +57,6 @@
 
 ## 🌐 Connect with Me
 
-<p align="left">
-  <a href="https://github.com/KshitijSharma19">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:kshitijofficial1920@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
   <a href="https://linkedin.com/in/kshitijsharma06">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
