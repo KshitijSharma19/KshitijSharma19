@@ -28,7 +28,7 @@
 ### Languages & Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,python,react,Node.js,Express.js,fastapi,tailwind,mysql,postgres,MongoDB,sqlite" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,python,react,nodejs,expressjs,fastapi,tailwind,mysql,postgres,mongodb,sqlite" />
   </a>
 </p>
 
