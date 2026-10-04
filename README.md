@@ -15,7 +15,6 @@
 
 - 🎓 Senior Computer Science Engineering Student at **JECRC University** (Class of 2027)
 - 💻 Interested in Software development, problem solving and building practical applications
-- 🔭 I'm currently working on [Classroom Management System](https://github.com/KshitijSharma19/Classroom_Management_System)
 - 🌱 Currently exploring AI integration — LLMs & RAG
 - 👜 Ex Team Lead at JECRC Incubation Center
 - 📍 Based in Jaipur
@@ -28,7 +27,7 @@
 ### Languages & Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,python,react,nodejs,expressjs,fastapi,tailwind,mysql,postgres,mongodb,sqlite" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,tailwind,react,nodejs,expressjs,mysql,postgres,mongodb,sqlite" />
   </a>
 </p>
 
@@ -36,13 +35,17 @@
 
 ## 🔥 Featured Projects
 
-📺  [WatchFlow - Full-Stack MERN App](https://github.com/KshitijSharma19/WatchFlow.git) 
+### 🔥 Featured Projects
 
-`React` `Node.js` `Express.js` `MongoDB` `JWT` `YouTube Data API`
+📺 [WatchFlow – Developer Learning OS & Coding Workspace](https://github.com/KshitijSharma19/WatchFlow)
 
-- Import YouTube playlists, track learning progress, take notes and resume videos across devices
-- Integrated **YouTube Data API** for playlist sync, auto-imports & daily learning streaks
-- 20+ REST APIs with JWT auth and ownership-based authorization
+`React 19` `Node.js` `Express.js` `MongoDB Atlas`  `Tailwind CSS v4` `Google Gemini` `Groq (Llama 3.3)` `YouTube API` `OAuth 2.0`
+
+- **Distraction-Free Video Workspace & DSA Sheets:** Auto-sync YouTube playlists with timestamped notes, interactive curriculum queues and 1000+ curated DSA problems (Striver, NeetCode, Blind 75) with multi-language solutions and LeetCode activity heatmaps.
+- **Dual-Engine AI Roadmaps:** Personalized day-by-day learning paths powered by Google Gemini & Groq (Llama 3.3 70B) with automatic failover and offline procedural generators.
+- **Categorized Notes Hub & AI Study Assistant:** Built-in document viewers with an AI document chatbot to explain, summarize and answer questions from technical study resources.
+- **Production-Ready Full-Stack System:** 25+ RESTful endpoints, JWT + GitHub/Google OAuth, header-based security and serverless Vercel deployment.
+
 
 ⚡  [Classroom Management System](https://github.com/KshitijSharma19/Classroom_Management_System.git)
 
