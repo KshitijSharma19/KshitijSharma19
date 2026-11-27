@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi there, I'm Kshitij Sharma 👋</h1>
+<img width="1742" height="447" alt="kshitij-banner" src="https://github.com/user-attachments/assets/e28f1c08-a260-4b9c-bc47-759c0c95de56" />
 </div>
 
 <div align="center">
@@ -15,8 +15,7 @@
 
 - 🎓 Senior Computer Science Engineering Student at **JECRC University** (Class of 2027)
 - 💻 Interested in Software development, problem solving and building practical applications
-- 🌱 Currently exploring AI integration — LLMs & RAG
-- 👜 Ex Team Lead at JECRC Incubation Center
+- 🌐 Curious about technology and how things work behind the scenes
 - 📍 Based in Jaipur
 - ⚡ Fun fact : I Google things I definitely should remember
 
@@ -27,7 +26,7 @@
 ### Languages & Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,tailwind,react,nodejs,expressjs,mysql,postgres,mongodb,sqlite" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,html,css,js,tailwind,react,vite,nodejs,expressjs,fastapi,mysql,postgres,mongodb" />
   </a>
 </p>
 
@@ -35,31 +34,31 @@
 
 ## 🔥 Featured Projects
 
-### 🔥 Featured Projects
-
 📺 [WatchFlow – Developer Learning OS & Coding Workspace](https://github.com/KshitijSharma19/WatchFlow)
 
-`React 19` `Node.js` `Express.js` `MongoDB Atlas`  `Tailwind CSS v4` `Google Gemini` `Groq (Llama 3.3)` `YouTube API` `OAuth 2.0`
+`React 19` `Node.js` `Express.js` `MongoDB Atlas` `Tailwind CSS v4` `Google Gemini` `Groq (Llama 3.3)` `YouTube API` `OAuth 2.0`
 
 - **Distraction-Free Video Workspace & DSA Sheets:** Auto-sync YouTube playlists with timestamped notes, interactive curriculum queues and 1000+ curated DSA problems (Striver, NeetCode, Blind 75) with multi-language solutions and LeetCode activity heatmaps.
 - **Dual-Engine AI Roadmaps:** Personalized day-by-day learning paths powered by Google Gemini & Groq (Llama 3.3 70B) with automatic failover and offline procedural generators.
 - **Categorized Notes Hub & AI Study Assistant:** Built-in document viewers with an AI document chatbot to explain, summarize and answer questions from technical study resources.
 - **Production-Ready Full-Stack System:** 25+ RESTful endpoints, JWT + GitHub/Google OAuth, header-based security and serverless Vercel deployment.
 
+<br/>
 
-⚡  [Classroom Management System](https://github.com/KshitijSharma19/Classroom_Management_System.git)
+🎓 [UniDesk – Academic Workspace & AI Study Companion](https://github.com/KshitijSharma19/UniDesk)
 
-`FastAPI` `React` `SQLAlchemy` `SQLite` `Tailwind CSS` `Gemini` 
+`React 19` `Tailwind v4` `FastAPI` `PostgreSQL` `Chart.js` `Gemini AI` `Vercel`
 
-- Building a comprehensive **Classroom Management System** for efficient student and faculty interaction.
-- Implemented a robust backend REST API using **FastAPI** and **SQLAlchemy** with an **SQLite** database.
-- Developed a responsive and intuitive frontend user interface using **React** and **Tailwind CSS**.
-- Integrated AI features using **Google Gemini** for enhanced functionality.
+- **Role-Based Academic Portals:** Dedicated dashboards for Students, Teachers, and Admins covering courses, attendance, assignment submissions and grading.
+- **Focus Room & Study Analytics:** Built-in Pomodoro deep-work timer with Zen mode, daily streaks, and **Chart.js** visualizations,
+- **Gemini AI Study Companion:** Context-aware tutor (`google-genai` SDK) generating concept breakdowns, quizzes and study plans with graceful offline fallback responses.
+- **Serverless Full-Stack:** Async **FastAPI** + **SQLAlchemy 2.0** REST API with **bcrypt** auth on **Neon PostgreSQL**, light/dark UI, and **Vercel** deployment.
 
 ---
 
 ## 🌐 Connect with Me
 
+<p align="left">
   <a href="https://linkedin.com/in/kshitijsharma06">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
