@@ -45,7 +45,7 @@
 
 <br/>
 
-🎓 [UniDesk – Academic Workspace & AI Study Companion](https://github.com/KshitijSharma19/UniDesk)
+🎓 [UniDesk – Academic Workspace](https://github.com/KshitijSharma19/UniDesk)
 
 `React 19` `Tailwind v4` `FastAPI` `PostgreSQL` `Chart.js` `Gemini AI` `Vercel`
 
